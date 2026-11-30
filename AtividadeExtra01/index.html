@@ -1,0 +1,42 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Pesquisa do Filme</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <div class="container">
+        <h1>Pesquisa do Filme</h1>
+        <p id="contador">Respostas: 0 de 45</p>
+
+        <label for="idade">Idade</label>
+        <input type="number" id="idade" min="1">
+
+        <label for="sexo">Sexo</label>
+        <select id="sexo">
+            <option value="">Selecione</option>
+            <option value="feminino">Feminino</option>
+            <option value="masculino">Masculino</option>
+            <option value="outros">Outros</option>
+        </select>
+
+        <label for="opiniao">Opinião</label>
+        <select id="opiniao">
+            <option value="">Selecione</option>
+            <option value="4">Ótimo</option>
+            <option value="3">Bom</option>
+            <option value="2">Regular</option>
+            <option value="1">Péssimo</option>
+        </select>
+
+        <button onclick="registrar()">Registrar resposta</button>
+        <button onclick="mostrarResultado()">Ver resultado</button>
+
+        <div id="resultado"></div>
+    </div>
+
+    <script src="script.js"></script>
+</body>
+</html>
