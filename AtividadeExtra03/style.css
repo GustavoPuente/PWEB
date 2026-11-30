@@ -1,0 +1,35 @@
+body {
+    font-family: Arial, sans-serif;
+    background-color: #f0f2f5;
+    display: flex;
+    justify-content: center;
+    padding: 40px 10px;
+}
+
+.container {
+    background-color: white;
+    width: 100%;
+    max-width: 500px;
+    padding: 25px;
+    border-radius: 10px;
+    box-shadow: 0 2px 8px rgba(0, 0, 0, 0.1);
+}
+
+h1 {
+    text-align: center;
+    color: #333;
+}
+
+h2 {
+    color: #8a3ffc;
+    border-bottom: 2px solid #8a3ffc;
+    padding-bottom: 5px;
+}
+
+.card {
+    background-color: #f7f3ff;
+    padding: 12px;
+    margin-bottom: 10px;
+    border-radius: 6px;
+    line-height: 1.5;
+}
